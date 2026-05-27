@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/animal.gd" id="1_anim"]
+
+[node name="Animal" type="Button"]
+custom_minimum_size = Vector2(280, 280)
+script = ExtResource("1_anim")
+text = "🐶"
+theme_override_font_sizes/font_size = 180
